@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="Nexus AI — a personal productivity workspace and AI assistant starter project.">
+  <title>Nexus AI — Your workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXUS<span class="muted"> AI</span></span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <button class="nav-item active" data-view="overview">◈ <span>Overview</span></button>
+      <button class="nav-item" data-view="tasks">✓ <span>My tasks</span></button>
+      <button class="nav-item" data-view="notes">▤ <span>Quick notes</span></button>
+      <div class="sidebar-bottom"><div class="status-dot"></div><span>Local workspace</span><span class="version">v0.1</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">PERSONAL COMMAND CENTER</span><h1 id="page-title">Good to see you.</h1></div><div class="top-actions"><span class="local-pill"><i></i> Offline ready</span><div class="avatar">N</div></div></header>
+      <section class="welcome panel">
+        <div><span class="eyebrow accent">YOUR SPACE. YOUR FLOW.</span><h2>Make room for<br><span class="gradient">great ideas.</span></h2><p>Plan your day, capture thoughts, and stay focused — all in one place.</p><button class="primary" id="focus-cta">Start a focus session <span>→</span></button></div>
+        <div class="orb-wrap"><div class="orb"><div class="orb-core"></div></div><span class="orbit-label">NEXUS / CORE</span></div>
+      </section>
+      <div class="section-heading"><div><span class="eyebrow">AT A GLANCE</span><h2>Your overview</h2></div><span class="date" id="today"></span></div>
+      <section class="stats">
+        <article class="stat panel"><span class="stat-icon">✓</span><span class="stat-label">TASKS LEFT</span><strong id="tasks-left">0</strong><small>Things on your list</small></article>
+        <article class="stat panel"><span class="stat-icon">▤</span><span class="stat-label">NOTES SAVED</span><strong id="notes-count">0</strong><small>Your ideas, captured</small></article>
+        <article class="stat panel"><span class="stat-icon">◷</span><span class="stat-label">FOCUS TIMER</span><strong id="timer-display">25:00</strong><small id="timer-status">Ready when you are</small></article>
+      </section>
+      <section class="workspace-grid">
+        <article class="panel content-panel" id="tasks-panel"><div class="panel-heading"><div><span class="eyebrow">STAY ON TRACK</span><h3>Today's tasks</h3></div><button class="text-button" data-view="tasks">View all →</button></div><form id="task-form" class="add-row"><input id="task-input" maxlength="100" placeholder="Add a task..." aria-label="New task" required><button class="add-button" aria-label="Add task">+</button></form><ul id="task-list" class="item-list"></ul></article>
+        <article class="panel content-panel" id="notes-panel"><div class="panel-heading"><div><span class="eyebrow">CAPTURE THE MOMENT</span><h3>Quick notes</h3></div><button class="text-button" data-view="notes">View all →</button></div><form id="note-form"><textarea id="note-input" maxlength="500" rows="3" placeholder="A thought, an idea, a reminder..." aria-label="Write a note"></textarea><div class="note-footer"><span>Saved only in this browser</span><button class="primary small">Save note</button></div></form><div id="notes-list" class="notes-list"></div></article>
+      </section>
+      <section class="panel assistant-panel"><div class="assistant-symbol">✳</div><div class="assistant-copy"><span class="eyebrow accent">NEXUS COMMAND</span><h3>Try a quick command</h3><p>This prototype responds to built-in local commands. AI model integration is a future step.</p></div><form id="command-form" class="command-form"><input id="command-input" placeholder="Type “help” to see commands..." aria-label="Enter a command"><button class="primary">Run</button></form><p id="command-output" class="command-output" aria-live="polite">Waiting for your command.</p></section>
+      <footer>Built with curiosity. <span>NEXUS AI · OPEN SOURCE STARTER</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

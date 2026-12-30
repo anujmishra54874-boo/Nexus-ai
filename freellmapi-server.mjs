@@ -4,7 +4,7 @@
 // Binds to 127.0.0.1 only. Default port: 8787.
 //
 // Usage:
-//   export FREELLMAPI_URL="http://127.0.0.1:3001"
+//   export FREELLMAPI_URL="https://freellmapi-889981044895.asia-south1.run.app"
 //   export FREELLMAPI_API_KEY="freellmapi-..."
 //   node freellmapi-server.mjs
 
@@ -25,7 +25,7 @@ const STATIC_FILES = new Map([
 ]);
 
 function chatEndpoint() {
-  const raw = (process.env.FREELLMAPI_URL || "http://127.0.0.1:3001").trim().replace(/\/+$/, "");
+  const raw = (process.env.FREELLMAPI_URL || "https://freellmapi-889981044895.asia-south1.run.app").trim().replace(/\/+$/, "");
   return raw.endsWith("/v1") ? `${raw}/chat/completions` : `${raw}/v1/chat/completions`;
 }
 

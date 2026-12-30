@@ -25,7 +25,7 @@ Tasks, notes, planner blocks, theme preference and focus totals are stored in th
 ## AI status — important
 The assistant defaults to local demo responses when opened directly via `index.html`. To enable live replies through a [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) gateway without exposing keys in browser JavaScript, run the included local proxy (Node 20+):
 ```bash
-export FREELLMAPI_URL="http://127.0.0.1:3001"
+export FREELLMAPI_URL="https://freellmapi-889981044895.asia-south1.run.app"
 export FREELLMAPI_API_KEY="freellmapi-your-unified-key"
 node freellmapi-server.mjs
 ```

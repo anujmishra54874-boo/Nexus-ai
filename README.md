@@ -23,7 +23,13 @@ A local-first productivity workspace built with HTML, CSS and vanilla JavaScript
 Tasks, notes, planner blocks, theme preference and focus totals are stored in this browser using localStorage. This frontend does not send them to a server. Clearing browser site data may erase them; use Export my data to keep a backup.
 
 ## AI status — important
-The assistant is currently a local demo, not a real AI chatbot. It uses simple browser-side responses and does not call Claude, OpenAI or another model. A real model integration needs a backend server to protect API credentials, validate requests and apply usage limits. Never put private API keys in script.js, HTML or a public repository.
+The assistant defaults to local demo responses when opened directly via `index.html`. To enable live replies through a [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) gateway without exposing keys in browser JavaScript, run the included local proxy (Node 20+):
+```bash
+export FREELLMAPI_URL="http://127.0.0.1:3001"
+export FREELLMAPI_API_KEY="freellmapi-your-unified-key"
+node freellmapi-server.mjs
+```
+Then open `http://127.0.0.1:8787/`. Never put private API keys in `script.js`, HTML, or a public repository (see `.env.example`).
 
 ## Project structure
 - index.html — application structure and views
